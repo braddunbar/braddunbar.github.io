@@ -3,8 +3,6 @@ content:
     label: Posts
     type: collection
     path: _posts
-    fields: [title, date]
-    default: { sort: date, order: desc }
     filename: '{year}-{month}-{day}-{primary}.md'
     fields:
       - name: title
