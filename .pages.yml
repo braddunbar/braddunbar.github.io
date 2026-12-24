@@ -1,3 +1,6 @@
+media:
+  input: /img
+  output: /img
 content:
   - name: posts
     label: Posts
