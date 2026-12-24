@@ -13,3 +13,5 @@ content:
         required: true
       - name: body
         type: rich-text
+      - name: image
+        type: image
